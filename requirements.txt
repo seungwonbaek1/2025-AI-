@@ -1,0 +1,15 @@
+ultralytics==8.3.170
+torch==2.8.0
+torchvision==0.23.0
+opencv-python==4.9.0.80
+pytesseract==0.3.13
+pdf2image==1.17.0
+Pillow==11.0.0
+pandas==2.0.3
+PyMuPDF==1.24.11
+python-pptx==0.6.23
+matplotlib==3.10.5
+numpy==1.26.4
+datasets==2.21.0
+tqdm==4.67.1
+#libreofiice는 파이썬 내장되어 있으므로 사용자 변수 path 추가 주의
